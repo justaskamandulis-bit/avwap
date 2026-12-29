@@ -1,0 +1,6 @@
+yfinance
+lxml
+pandas
+numpy
+requests
+matplotlib
